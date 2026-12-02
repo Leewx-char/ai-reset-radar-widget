@@ -1,0 +1,11 @@
+{
+  "name": "ai-reset-radar-widget",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Minimal iOS Scriptable Medium Widget monitoring official ad-hoc quota resets for Codex, Antigravity, and Claude via AIHOT free REST API.",
+  "scripts": {
+    "build": "node widget/build.mjs",
+    "test": "node --test tests/core.test.mjs tests/scriptable-smoke.test.mjs"
+  },
+  "license": "MIT"
+}
